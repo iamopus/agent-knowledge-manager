@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+.vite/
+
+# Stray compiler output next to the sources
+web/src/**/*.js
+shared/src/**/*.js
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Tests and evals output
+coverage/
+server/evals/results/
+
+# Logs
+logs/
+*.log
+logs.txt
+
+# Local data and database dumps
+pgdata/
+*.dump
+*.sql.gz
+
+# Temporary files
+tmp/
+*.tmp
+.cache/
+.eslintcache
+
+# Editors and OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code local settings
+.claude/settings.local.json

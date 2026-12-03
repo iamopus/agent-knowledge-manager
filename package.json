@@ -1,0 +1,40 @@
+{
+  "name": "pkm",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": [
+    "server",
+    "shared",
+    "web"
+  ],
+  "scripts": {
+    "build": "npm run build -w @pkm/shared && npm run build -w @pkm/server && npm run build -w @pkm/web",
+    "dev:api": "npm run build -w @pkm/shared && npm run dev:api -w @pkm/server",
+    "dev:bot": "npm run build -w @pkm/shared && npm run dev:bot -w @pkm/server",
+    "dev:web": "npm run dev -w @pkm/web",
+    "migrate": "npm run migrate -w @pkm/server",
+    "migrate:create": "npm run migrate:create -w @pkm/server",
+    "lint": "eslint server shared web",
+    "typecheck": "npm run build -w @pkm/shared && npm run typecheck -w @pkm/server && npm run typecheck -w @pkm/web",
+    "format": "prettier --write \"{server,shared,web}/**/*.{ts,tsx,json}\"",
+    "format:check": "prettier --check \"{server,shared,web}/**/*.{ts,tsx,json}\"",
+    "test": "npm run build -w @pkm/shared && npm run test -w @pkm/server && npm run test -w @pkm/web",
+    "test:integration": "npm run build -w @pkm/shared && npm run test:integration -w @pkm/server",
+    "evals": "npm run build -w @pkm/shared && npm run evals -w @pkm/server --",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^9.39.5",
+    "eslint-config-prettier": "^9.1.2",
+    "prettier": "^3.10.1",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "overrides": {
+    "glob": "^14.0.7"
+  }
+}

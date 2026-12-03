@@ -1,0 +1,305 @@
+[
+  {
+    "id": "same-name",
+    "group": "same",
+    "notes": [
+      { "date": "2026-03-01", "text": "Oleg likes jazz" },
+      { "date": "2026-03-05", "text": "Oleg bought a guitar" },
+      { "date": "2026-03-09", "text": "We were at Oleg's place" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Oleg"], "notes": [0, 1, 2] },
+      { "type": "concept", "names": ["jazz"], "optional": true },
+      { "type": "thing", "names": ["guitar"], "optional": true }
+    ]
+  },
+  {
+    "id": "short-name-declared",
+    "group": "same",
+    "notes": [
+      { "date": "2026-03-01", "text": "Met Alexander Boyko, everyone calls him Shurik" },
+      { "date": "2026-03-04", "text": "Shurik does rock climbing" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Alexander Boyko", "Shurik", "Alexander"], "notes": [0, 1] },
+      { "type": "concept", "names": ["rock climbing"], "optional": true }
+    ]
+  },
+  {
+    "id": "short-name-implied",
+    "group": "same",
+    "notes": [
+      { "date": "2026-03-01", "text": "My girlfriend Svetlana likes latte" },
+      { "date": "2026-03-08", "text": "Sveta, my girlfriend, is back from holiday" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Svetlana", "Sveta"], "notes": [0, 1] },
+      { "type": ["thing", "concept"], "names": ["latte"], "optional": true }
+    ]
+  },
+  {
+    "id": "possessive",
+    "group": "same",
+    "notes": [
+      { "date": "2026-03-01", "text": "Went to the cinema with Illia" },
+      { "date": "2026-03-02", "text": "Illia's move: helped him carry the boxes" },
+      { "date": "2026-03-03", "text": "Took my keys back from Illia" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Illia"], "notes": [0, 1, 2] },
+      { "type": ["place", "concept"], "names": ["cinema"], "optional": true },
+      { "type": "thing", "names": ["keys"], "optional": true }
+    ]
+  },
+  {
+    "id": "place-two-spellings",
+    "group": "same",
+    "notes": [
+      {
+        "date": "2026-03-01",
+        "text": "The Aroma Kava coffee shop in Podil makes a great cappuccino"
+      },
+      {
+        "date": "2026-03-06",
+        "text": "Stopped by AromaKava in Podil again, the cappuccino is still as good"
+      }
+    ],
+    "entities": [
+      { "type": "place", "names": ["Aroma Kava", "AromaKava"], "notes": [0, 1] },
+      { "type": "place", "names": ["Podil"], "optional": true },
+      { "type": ["thing", "concept"], "names": ["cappuccino"], "optional": true }
+    ]
+  },
+  {
+    "id": "mother-words",
+    "group": "same",
+    "notes": [
+      { "date": "2026-03-01", "text": "Mum is allergic to penicillin" },
+      { "date": "2026-03-07", "text": "Mum has started going to yoga" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Mum", "Mom", "mother"], "notes": [0, 1] },
+      { "type": ["thing", "concept"], "names": ["penicillin"], "optional": true },
+      { "type": "concept", "names": ["yoga"], "optional": true }
+    ]
+  },
+  {
+    "id": "same-city",
+    "group": "same",
+    "notes": [
+      { "date": "2026-03-01", "text": "Taras lives in Lviv" },
+      { "date": "2026-03-05", "text": "Nastya left Lviv for Kyiv" },
+      { "date": "2026-03-09", "text": "Taras is tired of Lviv" }
+    ],
+    "entities": [
+      { "type": "place", "names": ["Lviv"], "notes": [0, 1, 2] },
+      { "type": "person", "names": ["Taras"], "notes": [0, 2] },
+      { "type": "person", "names": ["Nastya", "Anastasia"], "notes": [1] },
+      { "type": "place", "names": ["Kyiv"], "notes": [1] }
+    ]
+  },
+  {
+    "id": "namesakes-surnames",
+    "group": "different",
+    "notes": [
+      { "date": "2026-03-01", "text": "Sasha Moroz from my department is into chess" },
+      { "date": "2026-03-03", "text": "Katya's sister, Sasha Tkach, lives in Odesa" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Sasha Moroz"], "notes": [0] },
+      { "type": "person", "names": ["Sasha Tkach"], "notes": [1] },
+      { "type": "person", "names": ["Katya"], "notes": [1] },
+      { "type": "place", "names": ["Odesa"], "notes": [1] },
+      { "type": "concept", "names": ["chess"], "optional": true }
+    ]
+  },
+  {
+    "id": "similar-names",
+    "group": "different",
+    "notes": [
+      { "date": "2026-03-01", "text": "Maryna plays the violin" },
+      { "date": "2026-03-02", "text": "Maria plays the piano" },
+      { "date": "2026-03-03", "text": "Karina plays the flute" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Maryna"], "notes": [0] },
+      { "type": "person", "names": ["Maria"], "notes": [1] },
+      { "type": "person", "names": ["Karina"], "notes": [2] },
+      { "type": ["thing", "concept"], "names": ["violin", "playing the violin"], "optional": true },
+      { "type": ["thing", "concept"], "names": ["piano", "playing the piano"], "optional": true },
+      { "type": ["thing", "concept"], "names": ["flute", "playing the flute"], "optional": true }
+    ]
+  },
+  {
+    "id": "similar-places",
+    "group": "different",
+    "notes": [
+      { "date": "2026-03-01", "text": "Aroma Kava has a good latte" },
+      { "date": "2026-03-04", "text": "Aroma Espresso Bar is expensive and noisy" }
+    ],
+    "entities": [
+      { "type": "place", "names": ["Aroma Kava"], "notes": [0] },
+      { "type": "place", "names": ["Aroma Espresso Bar"], "notes": [1] },
+      { "type": ["thing", "concept"], "names": ["latte"], "optional": true }
+    ]
+  },
+  {
+    "id": "person-and-place",
+    "group": "different",
+    "notes": [
+      { "date": "2026-03-01", "text": "Had dinner at the Natalie restaurant" },
+      { "date": "2026-03-03", "text": "Natalie from work has gone on holiday" }
+    ],
+    "entities": [
+      {
+        "type": "place",
+        "names": ["Natalie", "Natalie restaurant", "the Natalie restaurant"],
+        "notes": [0]
+      },
+      { "type": "person", "names": ["Natalie"], "notes": [1] }
+    ]
+  },
+  {
+    "id": "parents",
+    "group": "different",
+    "notes": [
+      { "date": "2026-03-01", "text": "Oleg's mum is a doctor" },
+      { "date": "2026-03-02", "text": "Ira's mum is a teacher" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Oleg's mum", "Oleg's mother", "Oleg's mom"], "notes": [0] },
+      { "type": "person", "names": ["Ira's mum", "Ira's mother", "Ira's mom"], "notes": [1] },
+      { "type": "person", "names": ["Oleg"], "optional": true },
+      { "type": "person", "names": ["Ira", "Iryna"], "optional": true }
+    ]
+  },
+  {
+    "id": "job-change",
+    "group": "change",
+    "notes": [
+      { "date": "2025-09-01", "text": "Illia works at Klarna" },
+      { "date": "2026-03-01", "text": "Illia left Klarna, he works at Spotify now" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Illia"], "notes": [0, 1] },
+      { "type": ["thing", "place", "concept"], "names": ["Klarna"], "notes": [0] },
+      { "type": ["thing", "place", "concept"], "names": ["Spotify"], "notes": [1] }
+    ],
+    "current": [{ "subject": "Illia", "predicate": "works_at", "objectEntity": "Spotify" }],
+    "outdated": [{ "subject": "Illia", "predicate": "works_at", "objectEntity": "Klarna" }]
+  },
+  {
+    "id": "city-change",
+    "group": "change",
+    "notes": [
+      { "date": "2025-05-01", "text": "Nastya lives in Kyiv" },
+      { "date": "2025-11-01", "text": "Nastya has moved to Vienna" },
+      { "date": "2026-03-01", "text": "Nastya has moved again, to Lisbon this time" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Nastya", "Anastasia"], "notes": [0, 1, 2] },
+      { "type": "place", "names": ["Kyiv"], "notes": [0] },
+      { "type": "place", "names": ["Vienna"], "notes": [1] },
+      { "type": "place", "names": ["Lisbon"], "notes": [2] }
+    ],
+    "current": [{ "subject": "Nastya", "predicate": "lives_in", "objectEntity": "Lisbon" }],
+    "outdated": [
+      { "subject": "Nastya", "predicate": "lives_in", "objectEntity": "Kyiv" },
+      { "subject": "Nastya", "predicate": "lives_in", "objectEntity": "Vienna" }
+    ]
+  },
+  {
+    "id": "taste-change",
+    "group": "change",
+    "notes": [
+      { "date": "2025-10-01", "text": "Vika likes cappuccino" },
+      { "date": "2026-03-01", "text": "Vika does not like cappuccino any more" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Vika", "Viktoria"], "notes": [0, 1] },
+      { "type": ["thing", "concept"], "names": ["cappuccino"], "optional": true }
+    ],
+    "current": [{ "subject": "Vika", "predicate": "dislikes", "object": ["cappuccino"] }],
+    "outdated": [{ "subject": "Vika", "predicate": "likes", "object": ["cappuccino"] }]
+  },
+  {
+    "id": "both-true",
+    "group": "unchanged",
+    "notes": [
+      { "date": "2026-02-01", "text": "Kostya likes jazz" },
+      { "date": "2026-03-01", "text": "Kostya likes rock" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Kostya", "Konstantin"], "notes": [0, 1] },
+      { "type": "concept", "names": ["jazz"], "optional": true },
+      { "type": "concept", "names": ["rock"], "optional": true }
+    ],
+    "current": [
+      {
+        "subject": "Kostya",
+        "predicate": ["likes", "listens_to", "has_hobby"],
+        "object": ["jazz"]
+      },
+      { "subject": "Kostya", "predicate": ["likes", "listens_to", "has_hobby"], "object": ["rock"] }
+    ]
+  },
+  {
+    "id": "two-trips",
+    "group": "unchanged",
+    "notes": [
+      { "date": "2026-02-10", "text": "Lena was in Prague yesterday" },
+      { "date": "2026-03-10", "text": "Lena was in Vienna yesterday" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Lena", "Olena"], "notes": [0, 1] },
+      { "type": "place", "names": ["Prague"], "notes": [0] },
+      { "type": "place", "names": ["Vienna"], "notes": [1] }
+    ],
+    "current": [
+      {
+        "subject": "Lena",
+        "predicate": "visited",
+        "objectEntity": "Prague",
+        "occurredOn": "2026-02-09"
+      },
+      {
+        "subject": "Lena",
+        "predicate": "visited",
+        "objectEntity": "Vienna",
+        "occurredOn": "2026-03-09"
+      }
+    ]
+  },
+  {
+    "id": "note-about-past",
+    "group": "unchanged",
+    "notes": [
+      { "date": "2026-02-01", "text": "Taras lives in Warsaw" },
+      { "date": "2026-03-01", "text": "Taras told me that he lived in Poltava as a child" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Taras"], "notes": [0, 1] },
+      { "type": "place", "names": ["Warsaw"], "notes": [0] },
+      { "type": "place", "names": ["Poltava"], "notes": [1] }
+    ],
+    "current": [{ "subject": "Taras", "predicate": "lives_in", "objectEntity": "Warsaw" }],
+    "notCurrent": [{ "subject": "Taras", "predicate": "lives_in", "objectEntity": "Poltava" }]
+  },
+  {
+    "id": "other-person",
+    "group": "unchanged",
+    "notes": [
+      { "date": "2026-02-01", "text": "Roma works at Google" },
+      { "date": "2026-03-01", "text": "Yura works at Google now" }
+    ],
+    "entities": [
+      { "type": "person", "names": ["Roma", "Roman"], "notes": [0] },
+      { "type": "person", "names": ["Yura", "Yurii"], "notes": [1] },
+      { "type": ["thing", "place", "concept"], "names": ["Google"], "notes": [0, 1] }
+    ],
+    "current": [
+      { "subject": "Roma", "predicate": "works_at", "objectEntity": "Google" },
+      { "subject": "Yura", "predicate": "works_at", "objectEntity": "Google" }
+    ]
+  }
+]

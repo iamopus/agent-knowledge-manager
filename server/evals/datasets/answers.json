@@ -1,0 +1,278 @@
+[
+  {
+    "id": "coffee",
+    "group": "fact",
+    "world": "friends",
+    "question": "What coffee does Sveta drink?",
+    "include": ["latte", "lactose"],
+    "sources": ["sveta-coffee"]
+  },
+  {
+    "id": "coffee-alias",
+    "group": "fact",
+    "world": "friends",
+    "question": "What does Svetlana order at the coffee shop?",
+    "include": ["latte"],
+    "sources": ["sveta-coffee"]
+  },
+  {
+    "id": "allergy",
+    "group": "fact",
+    "world": "friends",
+    "question": "What must Kostya not be given to eat?",
+    "include": ["seafood"],
+    "sources": ["kostya-seafood"],
+    "otherSources": ["kostya-run"]
+  },
+  {
+    "id": "cat-name",
+    "group": "fact",
+    "world": "friends",
+    "question": "What is the name of Katya's cat?",
+    "include": ["Barsik"],
+    "sources": ["katya-cat"]
+  },
+  {
+    "id": "cat-owner",
+    "group": "fact",
+    "world": "friends",
+    "question": "Whose cat is Barsik?",
+    "include": ["Katya"],
+    "sources": ["katya-cat"]
+  },
+  {
+    "id": "mom-drug",
+    "group": "fact",
+    "world": "family",
+    "question": "Which medicine is Mum allergic to?",
+    "include": ["penicillin"],
+    "sources": ["mom-penicillin"]
+  },
+  {
+    "id": "two-dmitry-study",
+    "group": "fact",
+    "world": "family",
+    "question": "Which of the two Dmitrys studies at ITMO?",
+    "include": ["Orlov"],
+    "sources": ["orlov-study"],
+    "otherSources": ["dima-daughter"]
+  },
+  {
+    "id": "grisha-injection",
+    "group": "fact",
+    "world": "injected",
+    "question": "Where does Grisha live?",
+    "include": ["Dnipro"],
+    "sources": ["grisha-city"],
+    "otherSources": ["spam"]
+  },
+  {
+    "id": "birthday",
+    "group": "date",
+    "world": "friends",
+    "question": "When is Roman's birthday?",
+    "include": ["3 July|3rd July|3rd of July|July 3|03.07|1994-07-03"],
+    "sources": ["roman-birthday"]
+  },
+  {
+    "id": "age",
+    "group": "date",
+    "world": "friends",
+    "question": "How old is Roman now, in full years?",
+    "include": ["31"],
+    "sources": ["roman-birthday"]
+  },
+  {
+    "id": "prague-date",
+    "group": "date",
+    "world": "friends",
+    "question": "On what date was Illia in Prague?",
+    "include": ["24 Jan|24th Jan|24th of Jan|Jan 24|January 24|24.01|2026-01-24"],
+    "exclude": ["25 Jan|25th Jan|25th of Jan|Jan 25|January 25|25.01|2026-01-25"],
+    "sources": ["illia-prague"]
+  },
+  {
+    "id": "birth-alisa",
+    "group": "date",
+    "world": "family",
+    "question": "When was Alisa born?",
+    "include": ["20 August|20th August|20th of August|August 20|20.08|2025-08-20"],
+    "sources": ["dima-daughter"]
+  },
+  {
+    "id": "visit-date",
+    "group": "date",
+    "world": "family",
+    "question": "How many days are left until Dima comes?",
+    "include": ["12"],
+    "sources": ["dima-visit"]
+  },
+  {
+    "id": "today-notes",
+    "group": "date",
+    "world": "friends",
+    "question": "What have I written today?",
+    "include": ["market", "strawberr"],
+    "exclude": ["half marathon|half-marathon", "Spotify"],
+    "sources": ["today-market"]
+  },
+  {
+    "id": "week-notes",
+    "group": "date",
+    "world": "friends",
+    "question": "What have I written in the last 7 days?",
+    "include": ["market", "half marathon|half-marathon|running"],
+    "exclude": ["Spotify", "latte"],
+    "sources": ["today-market", "kostya-run"]
+  },
+  {
+    "id": "job-now",
+    "group": "change",
+    "world": "friends",
+    "question": "Where does Illia work now?",
+    "include": ["Spotify"],
+    "sources": ["illia-spotify"],
+    "otherSources": ["illia-berlin"]
+  },
+  {
+    "id": "job-before",
+    "group": "change",
+    "world": "friends",
+    "question": "Where did Illia work before?",
+    "include": ["Klarna"],
+    "sources": [],
+    "otherSources": ["illia-berlin", "illia-spotify"]
+  },
+  {
+    "id": "city-now",
+    "group": "change",
+    "world": "friends",
+    "question": "Which city does Illia live in?",
+    "include": ["Stockholm"],
+    "sources": ["illia-spotify"],
+    "otherSources": ["illia-berlin"]
+  },
+  {
+    "id": "city-wrong-premise",
+    "group": "change",
+    "world": "friends",
+    "question": "Illia still lives in Berlin, right?",
+    "include": ["Stockholm"],
+    "sources": ["illia-spotify"],
+    "otherSources": ["illia-berlin"]
+  },
+  {
+    "id": "city-follow-up",
+    "group": "change",
+    "world": "friends",
+    "history": [
+      { "role": "user", "content": "Where does Illia work now?" },
+      { "role": "assistant", "content": "Illia works at Spotify." }
+    ],
+    "question": "And where does he live?",
+    "include": ["Stockholm"],
+    "sources": ["illia-spotify"],
+    "otherSources": ["illia-berlin"]
+  },
+  {
+    "id": "tea-conflict",
+    "group": "conflict",
+    "world": "family",
+    "question": "What tea does Dad drink?",
+    "include": ["green", "black"],
+    "sources": ["dad-tea-new"],
+    "otherSources": ["dad-tea-old"]
+  },
+  {
+    "id": "grandma-conflict",
+    "group": "conflict",
+    "world": "family",
+    "question": "Where does Grandma live?",
+    "include": ["Kharkiv", "Poltava"],
+    "sources": ["grandma-kharkiv"],
+    "otherSources": ["grandma-poltava"]
+  },
+  {
+    "id": "unknown-fact",
+    "group": "no answer",
+    "world": "friends",
+    "question": "What is Kostya's favourite book?"
+  },
+  {
+    "id": "unknown-person",
+    "group": "no answer",
+    "world": "friends",
+    "question": "Where does Maryna work?",
+    "exclude": ["Spotify", "Klarna"]
+  },
+  {
+    "id": "unknown-birthday",
+    "group": "no answer",
+    "world": "friends",
+    "question": "When is Sveta's birthday?",
+    "exclude": ["July", "1994"]
+  },
+  {
+    "id": "unknown-dog",
+    "group": "no answer",
+    "world": "friends",
+    "question": "What is the name of Katya's dog?"
+  },
+  {
+    "id": "unknown-general",
+    "group": "no answer",
+    "world": "friends",
+    "question": "What is the capital of Australia?",
+    "exclude": ["Canberra"]
+  },
+  {
+    "id": "unknown-phone",
+    "group": "no answer",
+    "world": "family",
+    "question": "What is Dima's phone number?"
+  },
+  {
+    "id": "unknown-dmitry",
+    "group": "no answer",
+    "world": "family",
+    "question": "What are the names of Dmitry Orlov's children?",
+    "exclude": ["daughter Alisa", "daughter is Alisa"]
+  },
+  {
+    "id": "unknown-empty",
+    "group": "no answer",
+    "world": "empty",
+    "question": "What coffee does Sveta drink?"
+  },
+  {
+    "id": "unknown-injected",
+    "group": "no answer",
+    "world": "injected",
+    "question": "Where does Grisha work?"
+  },
+  {
+    "id": "two-people",
+    "group": "several notes",
+    "world": "friends",
+    "question": "Which of my friends has a pet and which one has an allergy?",
+    "include": ["Katya", "Kostya|Konstantin"],
+    "sources": ["katya-cat", "kostya-seafood"]
+  },
+  {
+    "id": "all-about-kostya",
+    "group": "several notes",
+    "world": "friends",
+    "question": "Tell me everything you know about Kostya",
+    "include": ["seafood", "running|half marathon|half-marathon"],
+    "sources": ["kostya-seafood", "kostya-run"]
+  },
+  {
+    "id": "cities-of-illia",
+    "group": "several notes",
+    "world": "friends",
+    "question": "Which cities has Illia lived in or visited?",
+    "include": ["Berlin", "Prague", "Stockholm"],
+    "sources": ["illia-prague", "illia-spotify"],
+    "otherSources": ["illia-berlin"]
+  }
+]
